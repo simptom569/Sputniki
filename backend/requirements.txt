@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+httpx
+sgp4
+apscheduler
+pydantic-settings
+python-multipart
+redis[asyncio]
